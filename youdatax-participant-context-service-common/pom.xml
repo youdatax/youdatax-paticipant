@@ -29,7 +29,7 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-transaction</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>  
 <!--       implementation(project(":spi:common:protocol-spi"))-->
             
@@ -37,7 +37,7 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-store</artifactId> 
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
      
  <!--    testImplementation(project(":tests:junit-base"))-->

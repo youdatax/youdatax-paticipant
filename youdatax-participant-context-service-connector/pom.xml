@@ -19,13 +19,13 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-protocol</artifactId>  
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--      api(project(":spi:common:transaction-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-transaction</artifactId>  
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>         
 <!--    api(project(":spi:common:participant-context-config-spi"))-->
       <dependency>
